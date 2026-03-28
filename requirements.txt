@@ -1,0 +1,15 @@
+numpy
+pytz
+ephem
+duckduckgo-search
+beautifulsoup4
+requests
+customtkinter
+Pillow
+CTkToolTip
+skyfield
+matplotlib
+scipy
+win10toast
+pygame
+fpdf
